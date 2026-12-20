@@ -21,10 +21,12 @@ After obtaining the item you just have to use it (right-click) on whichever mob 
 #### Go crazy with it! There is no limit with chaining ;D
 
 # Demo Video
-https://github.com/user-attachments/assets/5cd6ef42-3929-43c7-8fc8-5e8c06d25bbc
+[![Watch the video](https://img.youtube.com/vi/<VIDEO_ID>/hqdefault.jpg)](https://www.youtube.com/embed/6XhGNCAdVrM)
+
+[<img src="https://img.youtube.com/vi/6XhGNCAdVrM/hqdefault.jpg" width="600" height="300" />](https://www.youtube.com/embed/6XhGNCAdVrM)
 
 ## Installation
-The mod can be downloaded from [Curseforge](https://www.curseforge.com/minecraft/mc-mods/mob-chains) or [Modrinth](https://modrinth.com/mod/mob-chains) (under review at the time of writing this).
+The mod can be downloaded from [Curseforge](https://www.curseforge.com/minecraft/mc-mods/mob-chains) or [Modrinth](https://modrinth.com/mod/mob-chains).
 You need to have these installed to use the mod:
 - [Minecraft 26.2](https://www.minecraft.net/en-us/store/minecraft-deluxe-collection-pc)
 - [Fabric Mod Loader](https://fabricmc.net/use/installer/)
